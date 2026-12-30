@@ -1,0 +1,5 @@
+yt-dlp
+faster-whisper
+av<19  # PyAV 19 breaks faster-whisper 1.2.1
+numpy
+truststore
